@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Meet the Team</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Hero Section -->
+      <section id="hero">
+        <!-- Canvas background inside hero section only -->
+        <canvas id="bg-canvas"></canvas>
+
+        <div class="container hero-content">
+          <h1 class="hero-title">MEET THE TEAM BEHIND <span> GrowTracker </span></h1>
+          <p class="hero-subtitle">We build modern, scalable, and high-performance web applications. Get to know the people who make it happen.</p>
+        </div>
+      </section>
+
+      <!-- Team Section -->
+      <section id="team">
+        <div class="container timeline-container">
+          <!-- Continuous SVG line spanning full team width -->
+          <div class="timeline-line-wrapper">
+            <svg id="timeline-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="line-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#EC5E27" />
+                  <stop offset="50%" stop-color="#FF8A50" />
+                  <stop offset="100%" stop-color="#EC5E27" />
+                </linearGradient>
+                <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="6" result="blur" />
+                  <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                </filter>
+              </defs>
+              <path id="timeline-path" d="" fill="none" stroke="url(#line-gradient)" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)" />
+              <circle id="timeline-dot" r="6" fill="#EC5E27" filter="url(#glow)" />
+            </svg>
+          </div>
+          
+          <div class="team-grid" id="team-grid">
+            <!-- Dynamically populated from src/teamData.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <div class="container contact-container">
+          <div class="contact-wrapper">
+            <div class="contact-header">
+              <h2>Have any Queiry? <br><span>Reach Out to Us</span></h2>
+            </div>
+            <div class="contact-form-card">
+              <form id="contact-form">
+                <div class="form-group">
+                  <label for="name"> Your Name</label>
+                  <input type="text" id="name" name="name" required placeholder="Type your name">
+                </div>
+                <div class="form-group">
+                  <label for="message">Message or Queiry?</label>
+                  <textarea id="message" name="message" required placeholder="What Issue You Are Facing ?" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+                <div id="form-message" class="form-message hidden">Thank you! Your message has been sent.</div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+    </div>
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
