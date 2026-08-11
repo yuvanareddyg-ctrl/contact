@@ -3,6 +3,11 @@ import { defineConfig, loadEnv } from 'vite';
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
   return {
+    server: {
+      watch: {
+        usePolling: true,
+      }
+    },
     plugins: [
       {
         name: 'resend-api-middleware',

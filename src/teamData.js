@@ -3,16 +3,16 @@ export const teamMembers = [
   {
     id: "USG",
     name: "Ujjwal Shreyas . G",
-    role: "DEVELOPER",
-    bio: "Front-end lead who obsesses over motion and typography. He turns rough sketches into interfaces that feel invincible. I lay the base so others can build ;)",
+    role: "STUDENT, DEVELOPER",
+    bio: "He's a full stack developer who likes working on projects that make a difference",
     email: "ujvivobook@gmail.com",
     image: "/team-images/usg.jpeg"
   },
   {
     id: "NTS",
     name: "Tanvi Sri . N",
-    role: "DEVELOPER",
-    bio: "Systems engineer behind the platform. She keeps the pipelines , makes everything come to life .",
+    role: "STUDENT, DEVELOPER",
+    bio: "She's a UI UX developer who wants to make beautiful and user-friendly interfaces",
     email: "ntanvisri3759@gmail.com",
     image: "/team-images/nts.jpeg"
   },
@@ -20,16 +20,16 @@ export const teamMembers = [
     id: "YRG",
     name: "Yuvana . G",
     role: "DEVELOPER",
-    bio: "Product engineer who lives between design and code. She prototypes fast, cuts scope faster, and cares deeply about accessibility. Also the team's coffee purist.",
+    bio: "She's a backend developer that works on the core of the product",
     email: "yuvanareddyg@gmail.com",
     image: "/team-images/yrg.jpeg"
   },
   {
     id: "thr",
-    name: "Harinarayana T",
+    name: "Prof. T . Harinarayana",
     role: "OFFICIAL MENTOR @ OTBI , Osmania University",
     bio: "He started the studio to prove small teams can outbuild big ones. Handles partnerships, press and anything you can't solve elsewhere.",
-    email: "[EMAIL_ADDRESS]",
+    email: "advisor.tbi@osmania.ac.in",
     image: "/team-images/thn.png"
   }
 ];
