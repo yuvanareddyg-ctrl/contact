@@ -6,7 +6,7 @@ export const teamMembers = [
     role: "STUDENT, DEVELOPER",
     bio: "He's a full stack developer who likes working on projects that make a difference",
     email: "ujvivobook@gmail.com",
-    image: "/team-images/usg.jpeg"
+    image: "/team-images/usg.png"
   },
   {
     id: "NTS",

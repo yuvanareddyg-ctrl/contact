@@ -386,6 +386,18 @@ footer {
 }
 
 @media (max-width: 900px) {
+  #hero {
+    padding: 80px 0;
+  }
+
+  #team {
+    padding: 80px 0 100px;
+  }
+
+  .team-grid {
+    gap: 80px;
+  }
+
   .contact-wrapper {
     grid-template-columns: 1fr;
     padding: 40px;
@@ -420,11 +432,28 @@ footer {
 }
 
 @media (max-width: 600px) {
+  #hero {
+    padding: 60px 0;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
   .contact-wrapper {
     padding: 30px 20px;
   }
 
   .profile-img-wrap {
+    max-width: 300px;
     height: 300px;
+  }
+
+  .card-content h3 {
+    font-size: 2rem;
+  }
+
+  .card-content .bio {
+    font-size: 1rem;
   }
 }
