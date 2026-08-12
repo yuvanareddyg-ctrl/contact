@@ -14,7 +14,7 @@ export const teamMembers = [
     role: "STUDENT, DEVELOPER",
     bio: "She's a UI-UX developer who wants to make beautiful and user-friendly interfaces",
     email: "ntanvisri3759@gmail.com",
-    image: "https://cdn.phototourl.com/free/2026-08-12-7c1aa11f-4449-4c8c-9c24-9af6c601d906.jpg"
+    image: "https://cdn.phototourl.com/free/2026-08-12-461c11e0-2826-41d6-b7ec-d30ca5b2c7e7.jpg"
   },
   {
     id: "YRG",
@@ -22,7 +22,7 @@ export const teamMembers = [
     role: "STUDENT,DEVELOPER",
     bio: "She's a backend developer that works on the core of the product",
     email: "yuvanareddyg@gmail.com",
-    image: "https://cdn.phototourl.com/free/2026-08-12-4c1de51e-aeb0-42ff-8c91-31069e3aa0c5.jpg"
+    image: "https://cdn.phototourl.com/free/2026-08-12-b0f13abc-8612-4186-8491-18514faf1746.jpg"
   },
   {
     id: "thr",
