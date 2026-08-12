@@ -6,7 +6,7 @@ export const teamMembers = [
     role: "STUDENT, DEVELOPER",
     bio: "He's a full stack developer who likes working on projects that make a difference",
     email: "ujvivobook@gmail.com",
-    image: "https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/a6fncku8x253cseb7ta3"
+    image: "https://cdn.phototourl.com/free/2026-08-12-b5255268-31e4-4faf-91b7-6a43ec8160f0.jpg"
   },
   {
     id: "NTS",
@@ -14,7 +14,7 @@ export const teamMembers = [
     role: "STUDENT, DEVELOPER",
     bio: "She's a UI-UX developer who wants to make beautiful and user-friendly interfaces",
     email: "ntanvisri3759@gmail.com",
-    image: "https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/degejfnphg62xqscmdua"
+    image: "https://cdn.phototourl.com/free/2026-08-12-7c1aa11f-4449-4c8c-9c24-9af6c601d906.jpg"
   },
   {
     id: "YRG",
@@ -22,7 +22,7 @@ export const teamMembers = [
     role: "STUDENT,DEVELOPER",
     bio: "She's a backend developer that works on the core of the product",
     email: "yuvanareddyg@gmail.com",
-    image: "https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/tukrruom9lw8qa8ewixv"
+    image: "https://cdn.phototourl.com/free/2026-08-12-4c1de51e-aeb0-42ff-8c91-31069e3aa0c5.jpg"
   },
   {
     id: "thr",
